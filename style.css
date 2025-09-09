@@ -1,0 +1,95 @@
+*{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body{
+    background: #f9f9f9;
+    color: #333;
+    background-image:url(shop.jpg);
+}
+    .navbar{
+        display: flex;
+        flex-wrap: wrap;
+        justify-content:space-between ;
+        align-items: center;
+        border-radius:20px 20px 0 0 ;
+        background: #111;
+        color: #fff;
+        position: sticky;
+        z-index: 1000;
+        top: 0;
+        padding: 1rem 2rem;
+    }
+    .logo{
+        font-size: 1.5rem;
+        font-weight: bold;
+        color: #fe7300;
+    }
+    .nav-links{
+        display: flex;
+        flex-wrap: wrap;
+        list-style:none;
+        gap: 1.2rem;
+
+    }
+    .nav-links a {
+        text-decoration: none;
+        padding: 0.4rem 0.8rem;
+        color: #fff;
+        border-radius: 4px;
+    }
+    .nav-links a:hover {
+        background: #fe7300;
+        color: #111;
+    }
+     .nav-icons{
+           display: flex;
+           flex-wrap: wrap;
+     }
+    .serch-bar{
+        padding: 6px 10px;
+        border: none;
+        border-radius: 4px;
+    }
+    .btn{
+        padding: 6px;
+        text-decoration: none;
+        background: #ff5e0d;
+        border-radius: 4px;
+        transition: 0.3s;
+    }
+    .btn:hover{
+        background-color: #7a2900;
+    }
+    .banner{
+        height: 80vh;
+        background: url("img.jpg") no-repeat center center/cover;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 20;
+        color: #f9f9f9;
+    }
+    .banner-div{
+        background:rgb(0 0 0.5) ;
+        backdrop-filter: blur(20px);
+        padding: 30;
+        border-radius: 20;
+    }
+    banner-div h1{
+
+    }
+     fotter {
+        padding: 20px 50px;
+        background-color: #111;
+        border-radius: 0 0 20 20;
+        color: #f9f9f9;
+    }
+    .fotter-content{
+        display: flex;
+        justify-self: center;
+        align-items: center;
+    }
+     
